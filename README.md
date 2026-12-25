@@ -56,7 +56,6 @@ I'm a developer who enjoys building practical web experiences and learning by cr
 
 ## GitHub Dashboard
 
-These charts refresh daily from my public, non-fork repositories. Language percentages represent source-code volume; framework and tool percentages represent the share of repositories with detectable dependency or configuration evidence. The charts indicate project usage, not skill level.
 
 ### Contributions & Activity
 
