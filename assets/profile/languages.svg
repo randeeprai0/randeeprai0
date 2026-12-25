@@ -14,13 +14,13 @@
 <text x="40" y="53" fill="#e6edf3" font-size="23" font-weight="700">Language mix</text>
 <text x="40" y="80" fill="#8b949e" font-size="13">Share of source-code bytes across 13 public projects</text>
 <circle cx="280" cy="241" r="118" fill="none" stroke="#30363d" stroke-width="34"/>
-<circle cx="280" cy="241" r="118" fill="none" stroke="#f1e05a" stroke-width="34" stroke-dasharray="329.62 411.80" stroke-dashoffset="-0.00" transform="rotate(-90 280 241)"/>
-<circle cx="280" cy="241" r="118" fill="none" stroke="#3178c6" stroke-width="34" stroke-dasharray="238.22 503.20" stroke-dashoffset="-332.62" transform="rotate(-90 280 241)"/>
-<circle cx="280" cy="241" r="118" fill="none" stroke="#663399" stroke-width="34" stroke-dasharray="96.44 644.98" stroke-dashoffset="-573.84" transform="rotate(-90 280 241)"/>
-<circle cx="280" cy="241" r="118" fill="none" stroke="#e34c26" stroke-width="34" stroke-dasharray="31.67 709.75" stroke-dashoffset="-673.28" transform="rotate(-90 280 241)"/>
-<circle cx="280" cy="241" r="118" fill="none" stroke="#3572a5" stroke-width="34" stroke-dasharray="23.03 718.39" stroke-dashoffset="-707.95" transform="rotate(-90 280 241)"/>
-<circle cx="280" cy="241" r="118" fill="none" stroke="#8b949e" stroke-width="34" stroke-dasharray="0.72 740.70" stroke-dashoffset="-733.98" transform="rotate(-90 280 241)"/>
-<circle cx="280" cy="241" r="118" fill="none" stroke="#8b949e" stroke-width="34" stroke-dasharray="0.72 740.70" stroke-dashoffset="-737.70" transform="rotate(-90 280 241)"/>
+<circle cx="280" cy="241" r="118" fill="none" stroke="#f1e05a" stroke-width="34" stroke-dasharray="329.89 411.52" stroke-dashoffset="-0.00" transform="rotate(-90 280 241)"/>
+<circle cx="280" cy="241" r="118" fill="none" stroke="#3178c6" stroke-width="34" stroke-dasharray="238.36 503.06" stroke-dashoffset="-332.89" transform="rotate(-90 280 241)"/>
+<circle cx="280" cy="241" r="118" fill="none" stroke="#663399" stroke-width="34" stroke-dasharray="96.45 644.96" stroke-dashoffset="-574.25" transform="rotate(-90 280 241)"/>
+<circle cx="280" cy="241" r="118" fill="none" stroke="#e34c26" stroke-width="34" stroke-dasharray="31.45 709.96" stroke-dashoffset="-673.71" transform="rotate(-90 280 241)"/>
+<circle cx="280" cy="241" r="118" fill="none" stroke="#3572a5" stroke-width="34" stroke-dasharray="23.28 718.13" stroke-dashoffset="-708.16" transform="rotate(-90 280 241)"/>
+<circle cx="280" cy="241" r="118" fill="none" stroke="#8b949e" stroke-width="34" stroke-dasharray="0.54 740.88" stroke-dashoffset="-734.44" transform="rotate(-90 280 241)"/>
+<circle cx="280" cy="241" r="118" fill="none" stroke="#8b949e" stroke-width="34" stroke-dasharray="0.43 740.98" stroke-dashoffset="-737.98" transform="rotate(-90 280 241)"/>
 <text x="280" y="234" text-anchor="middle" fill="#e6edf3" font-size="31" font-weight="700">7</text>
 <text x="280" y="258" text-anchor="middle" fill="#8b949e" font-size="12">languages</text>
 <circle cx="540" cy="123" r="5" fill="#f1e05a"/>
