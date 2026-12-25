@@ -58,6 +58,17 @@ I'm a developer who enjoys building practical web experiences and learning by cr
 
 These charts refresh daily from my public, non-fork repositories. Language percentages represent source-code volume; framework and tool percentages represent the share of repositories with detectable dependency or configuration evidence. The charts indicate project usage, not skill level.
 
+### Contributions & Activity
+
+Live stats include total commits, stars, pull requests, and issues. The streak card shows your current and longest contribution streaks.
+
+<div align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=randeeprai0&theme=github_dark" alt="GitHub commits, stars, pull requests, and issues" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=randeeprai0&theme=github-dark-blue&hide_border=true" alt="Current and longest GitHub contribution streaks" />
+</div>
+
+### Projects & Technology
+
 <div align="center">
   <img width="100%" src="./assets/profile/overview.svg" alt="Public project overview" />
   <img width="100%" src="./assets/profile/languages.svg" alt="Programming language share by source-code volume" />
