@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="235" viewBox="0 0 1000 235" role="img" aria-labelledby="title description">
+<title id="title">GitHub project overview</title>
+<desc id="description">GitHub project overview, generated from public GitHub repositories.</desc>
+<defs>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#58a6ff"/>
+<stop offset="100%" stop-color="#a78bfa"/>
+</linearGradient>
+</defs>
+<rect width="1000" height="235" rx="24" fill="#0d1117"/>
+<rect width="1000" height="5" rx="3" fill="url(#accent)"/>
+<rect x="1" y="1" width="998" height="233" rx="23" fill="none" stroke="#30363d"/>
+<style>text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}</style>
+<text x="40" y="52" fill="#e6edf3" font-size="24" font-weight="700">Open-source snapshot</text>
+<text x="40" y="79" fill="#8b949e" font-size="13">Public, non-fork repositories · automatically refreshed daily</text>
+<rect x="32" y="105" width="220" height="96" rx="16" fill="#161b22" stroke="#30363d"/>
+<circle cx="54" cy="128" r="4" fill="#58a6ff"/>
+<text x="67" y="133" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="1">PUBLIC PROJECTS</text>
+<text x="52" y="176" fill="#e6edf3" font-size="30" font-weight="700">13</text>
+<rect x="268" y="105" width="220" height="96" rx="16" fill="#161b22" stroke="#30363d"/>
+<circle cx="290" cy="128" r="4" fill="#f2cc60"/>
+<text x="303" y="133" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="1">STARS</text>
+<text x="288" y="176" fill="#e6edf3" font-size="30" font-weight="700">12</text>
+<rect x="504" y="105" width="220" height="96" rx="16" fill="#161b22" stroke="#30363d"/>
+<circle cx="526" cy="128" r="4" fill="#a78bfa"/>
+<text x="539" y="133" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="1">FORKS</text>
+<text x="524" y="176" fill="#e6edf3" font-size="30" font-weight="700">0</text>
+<rect x="740" y="105" width="220" height="96" rx="16" fill="#161b22" stroke="#30363d"/>
+<circle cx="762" cy="128" r="4" fill="#3fb950"/>
+<text x="775" y="133" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="1">LANGUAGES</text>
+<text x="760" y="176" fill="#e6edf3" font-size="30" font-weight="700">7</text>
+</svg>

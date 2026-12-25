@@ -1,0 +1,45 @@
+name: Update profile charts
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - scripts/generate_profile_charts.py
+      - .github/workflows/update-profile-charts.yml
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Generate profile charts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_profile_charts.py --username randeeprai0
+
+      - name: Commit updated charts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/profile/
+          if git diff --cached --quiet; then
+            echo "Charts are already up to date."
+            exit 0
+          fi
+          git commit -m "Update profile charts" -m "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
+          git push
